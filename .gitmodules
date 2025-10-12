@@ -7,5 +7,5 @@
 	url = https://github.com/evansh666/openvla-oft.git
 	branch = main
 [submodule "baselines/openpi"]
-	path = baselines/baselines/openpi
+	path = baselines/openpi
 	url = https://github.com/tapri-lab/openpi.git
