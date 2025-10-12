@@ -1,7 +1,3 @@
-[submodule "baselines/openpi"]
-	path = baselines/openpi
-	url = https://github.com/wensi-ai/openpi.git
-	branch = behavior
 [submodule "baselines/il_lib"]
 	path = baselines/il_lib
 	url = https://github.com/wensi-ai/il_lib.git
@@ -10,3 +6,6 @@
 	path = baselines/openvla-oft
 	url = https://github.com/evansh666/openvla-oft.git
 	branch = main
+[submodule "baselines/openpi"]
+	path = baselines/baselines/openpi
+	url = https://github.com/tapri-lab/openpi.git
